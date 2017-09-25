@@ -2,6 +2,7 @@
   * [[Home]]
   * [[Requirements]]
   * [[Should You Use Duality?|Choosing Duality]]
+  * [[홈]]
 
 **Tutorials**
   * [[Getting Started]]
