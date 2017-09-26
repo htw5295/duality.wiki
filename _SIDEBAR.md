@@ -1,8 +1,7 @@
 **Introduction**
-  * [[Home]]
-  * [[Requirements]]
+  * [[Home]] | [[홈]]
+  * [[Requirements]] | [[요구사항]]
   * [[Should You Use Duality?|Choosing Duality]]
-  * [[홈]]
 
 **Tutorials**
   * [[Getting Started]]
